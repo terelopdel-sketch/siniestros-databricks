@@ -12,7 +12,7 @@ En este conjunto de datos francés, los jóvenes tienen mucho más riesgo y la z
 
 ## Tecnologías
 
-Databricks Free Edition, PySpark, Delta Lake, Databricks Jobs, Python (pandas, SciPy, statsmodels).
+Databricks Free Edition, PySpark, Spark SQL, Delta Lake, Databricks Jobs, Python (pandas, SciPy, statsmodels).
 
 ## Cómo funciona
 
